@@ -15,12 +15,12 @@ func main() {
 	}
 
 	colours := map[string]int{
-		"r": 0,
 		"o": 1,
 		"y": 2,
 		"g": 3,
 		"b": 4,
 		"v": 5,
+		"r": 6,
 	}
 
 	f, err := os.Open(*inputFile)
